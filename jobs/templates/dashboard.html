@@ -1,0 +1,9 @@
+<h1>Job Applications</h1>
+
+{% for job in jobs %}
+  <div>
+    <h3>{{ job.company }}</h3>
+    <p>{{ job.role }}</p>
+    <p>{{ job.status }}</p>
+  </div>
+{% endfor %}
